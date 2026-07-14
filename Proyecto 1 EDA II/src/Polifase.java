@@ -5,7 +5,7 @@ public class Polifase {
 
     public static void polifase(File archivo) throws IOException {
         Scanner sc = new Scanner(System.in);//Creamos un nuevo Objeto del tipo Scanner para poder obtener las entradas del usuario
-        float opc;
+        float opc = 0;
 
         String Arch0 = "G:\\Proyecto 1 EDA II\\Proyecto 1 EDA II\\src\\prueba.txt"; // Se declara la ruta absoluta del fichero 0 en donde se encuentra la lista a ordenar.
         String Arch1 = "G:\\Proyecto 1 EDA II\\Proyecto 1 EDA II\\src\\f1.txt"; // Se declara la ruta absoluta del fichero auxiliar 1 donde se guardaran los bloques de números ordenados.
